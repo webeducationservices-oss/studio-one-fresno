@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/blog/does-semi-permanent-hair-dye-damage-hair-and-why-it-never-looks-like-the-salon",
+      "destination": "/blog/semi-permanent-hair-color-damage",
+      "permanent": true
+    },
+    {
       "source": "/legal",
       "destination": "/terms",
       "permanent": true
@@ -42,6 +47,16 @@
     {
       "source": "/blog/hair-thinning-solutions-for-women-over-40-studio-one",
       "destination": "/blog/navigating-hair-thinning-solutions-women-over-40",
+      "permanent": true
+    },
+    {
+      "source": "/hair-color-fresno-preview",
+      "destination": "/hair-color-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/team-members/maegan-stemwedel",
+      "destination": "/meet-the-team",
       "permanent": true
     }
   ],
