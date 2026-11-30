@@ -55,6 +55,11 @@
       "permanent": true
     },
     {
+      "source": "/team-members/shelby",
+      "destination": "/meet-the-team",
+      "permanent": true
+    },
+    {
       "source": "/team-members/maegan-stemwedel",
       "destination": "/meet-the-team",
       "permanent": true
