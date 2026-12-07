@@ -561,3 +561,13 @@
 document.querySelectorAll('.copyright-year').forEach(function (el) {
   el.textContent = new Date().getFullYear();
 });
+
+/* ===== Years of experience =====
+ * <span data-years-since="1998">28</span> renders the current count, so
+ * "28 years behind the chair" becomes 29 next January with no edit. The number
+ * in the HTML is the no-JS fallback; keep it current when touching the page.
+ */
+document.querySelectorAll('[data-years-since]').forEach(function (el) {
+  var start = parseInt(el.getAttribute('data-years-since'), 10);
+  if (start > 1900) el.textContent = new Date().getFullYear() - start;
+});
