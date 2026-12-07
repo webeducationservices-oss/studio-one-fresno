@@ -109,7 +109,22 @@
       .cta-band{padding:64px 24px}
     }
 
+  
+    /* Program photos (restored from the original Webflow page) */
+    .intro-split{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+    .intro-img{aspect-ratio:4/3;overflow:hidden;border-radius:2px}
+    .intro-img img{width:100%;height:100%;object-fit:cover}
+    .week-img{margin:-36px -32px 28px;aspect-ratio:5/4;overflow:hidden;border-radius:2px 2px 0 0}
+    .week-img img{width:100%;height:100%;object-fit:cover}
+    .cta-band{position:relative;overflow:hidden}
+    .cta-band-bg{position:absolute;inset:0;z-index:0}
+    .cta-band-bg img{width:100%;height:100%;object-fit:cover;object-position:80% 50%;opacity:.28}
+    .cta-band-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55),rgba(10,10,10,.8))}
+    .cta-band .section-inner{position:relative;z-index:1}
+    @media (max-width:768px){.intro-split{grid-template-columns:1fr;gap:32px}}
   </style>
+
+  <link rel="preload" as="image" type="image/webp" href="/images/shadowing/studio-one-shadowing-program-fresno.webp" fetchpriority="high">
 
   <link rel="stylesheet" href="/styles.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="/styles.css"></noscript>
@@ -193,6 +208,7 @@
   <main id="main">
 
   <section class="page-hero" style="min-height:60vh">
+    <div class="page-hero-bg"><img src="/images/shadowing/studio-one-shadowing-program-fresno.webp" alt="" width="1024" height="682" loading="eager" decoding="async" fetchpriority="high" style="object-position:30% 50%"></div>
     <div class="page-hero-overlay"></div>
     <div class="page-hero-content" data-animate>
       <p class="eyebrow">Studio One Shadow Program</p>
@@ -204,10 +220,13 @@
 
   <section class="section section--dark">
     <div class="section-inner">
-      <div data-animate class="text-center" style="max-width:820px;margin:0 auto">
+      <div class="intro-split">
+        <div class="intro-img" data-animate><img src="/images/shadowing/shadowing-program-mentoring-cat-barco.webp" alt="Cat Barco mentoring a stylist through a hair extension service at Studio One Hair Design in Fresno" width="1024" height="682" loading="lazy" decoding="async"></div>
+        <div data-animate>
         <p class="eyebrow">An Invitation</p>
         <h2 class="section-heading">Are you ready to start a transformative journey in the world of hair design?</h2>
         <p style="font-size:16px;color:var(--light-gray);font-weight:300;line-height:1.8">Studio One Hair Design is thrilled to announce our exclusive Studio One Shadow Program, led by talented Cat Barco. Whether you are a newly licensed cosmetologist or looking to elevate your skills, this program offers a unique opportunity to refine your techniques and immerse yourself in the vibrant salon culture.</p>
+      </div>
       </div>
     </div>
   </section>
@@ -222,6 +241,7 @@
 
       <div class="week-grid">
         <div class="week-card" data-animate>
+          <div class="week-img"><img src="/images/shadowing/shadowing-week-1-client-experience.webp" alt="Cat Barco curling a guest&rsquo;s hair at the mirror while a Studio One stylist assists" width="820" height="1232" loading="lazy" decoding="async" style="object-position:50% 30%"></div>
           <div class="week-label">Week 1</div>
           <h3 class="week-title">Introduction to Studio One Culture and Client Interaction</h3>
           <ul class="week-list">
@@ -233,6 +253,7 @@
         </div>
 
         <div class="week-card" data-animate>
+          <div class="week-img"><img src="/images/shadowing/shadowing-week-2-blowout.webp" alt="A Studio One stylist blow-drying a guest&rsquo;s sectioned hair for a smooth blowout" width="820" height="1232" loading="lazy" decoding="async" style="object-position:50% 42%"></div>
           <div class="week-label">Week 2</div>
           <h3 class="week-title">Dive into the fundamentals of preparing hair for the perfect blowout</h3>
           <ul class="week-list">
@@ -244,6 +265,7 @@
         </div>
 
         <div class="week-card" data-animate>
+          <div class="week-img"><img src="/images/shadowing/shadowing-week-3-signature-curls.webp" alt="A Studio One stylist creating soft curls with a curling iron" width="820" height="1232" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
           <div class="week-label">Week 3</div>
           <h3 class="week-title">Creating signature Studio One curls</h3>
           <ul class="week-list">
@@ -254,6 +276,7 @@
         </div>
 
         <div class="week-card" data-animate>
+          <div class="week-img"><img src="/images/shadowing/shadowing-week-4-color.webp" alt="A stylist mixing hair color in a bowl with a tint brush at Studio One" width="820" height="1232" loading="lazy" decoding="async" style="object-position:50% 55%"></div>
           <div class="week-label">Week 4</div>
           <h3 class="week-title">Get ready for an exciting deep dive into all things color!</h3>
           <ul class="week-list">
@@ -305,6 +328,7 @@
   </section>
 
   <section class="cta-band">
+    <div class="cta-band-bg" aria-hidden="true"><img src="/images/shadowing/shadowing-program-studio-one-team.webp" alt="" width="1024" height="682" loading="lazy" decoding="async"></div>
     <div class="section-inner" data-animate>
       <p class="eyebrow">Investing in Yourself</p>
       <h2 class="section-heading" style="margin-bottom:20px">Remember, investing in yourself is crucial for personal and professional growth.</h2>
