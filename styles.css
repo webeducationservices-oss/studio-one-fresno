@@ -26,6 +26,7 @@
 :root {
   --olive: #4c5223;
   --olive-light: #727a35;
+  --olive-text: #80893d;
   --black: #000000;
   --dark: #0a0a0a;
   --white: #ffffff;
@@ -248,7 +249,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; font-f
   padding: 4px 0;
 }
 .nav-links a:hover {
-  color: var(--olive-light);
+  color: var(--olive-text);
   padding-left: 8px;
 }
 .nav-links a.nav-primary {
@@ -258,7 +259,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; font-f
   border-bottom: 1px solid var(--olive);
 }
 .nav-links a.nav-primary:hover {
-  color: var(--olive-light);
+  color: var(--olive-text);
   border-color: var(--olive-light);
 }
 .nav-tertiary {
@@ -823,7 +824,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; font-f
   margin-bottom: 4px;
   transition: color 0.3s;
 }
-.footer-phone:hover { color: var(--olive-light); }
+.footer-phone:hover { color: var(--olive-text); }
 
 .hours-table {
   border-collapse: collapse;
@@ -886,7 +887,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; font-f
   color: var(--off-white);
   transition: color 0.3s;
 }
-.footer-social a:hover { color: var(--olive-light); }
+.footer-social a:hover { color: var(--olive-text); }
 
 .footer-nav {
   display: flex;
@@ -903,7 +904,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; font-f
   transition: color 0.3s;
   text-align: right;
 }
-.footer-nav a:hover { color: var(--olive-light); }
+.footer-nav a:hover { color: var(--olive-text); }
 
 .footer-map {
   border-radius: 4px;
@@ -1009,7 +1010,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; font-f
 }
 .wholesale-link span {
   display: inline-block;
-  color: var(--olive-light);
+  color: var(--olive-text);
   letter-spacing: 1px;
   font-weight: 600;
   text-transform: uppercase;

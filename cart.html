@@ -6,6 +6,7 @@
   <title>Cart | Studio One Shop</title>
   <meta name="description" content="Review items in your Studio One cart and check out.">
   <link rel="canonical" href="https://www.studioonefresno.com/cart">
+  <meta name="robots" content="noindex, follow">
   <meta property="og:title" content="Cart | Studio One Shop">
   <meta property="og:description" content="Review items in your Studio One cart and check out.">
   <meta property="og:image" content="https://www.studioonefresno.com/images/og-image.jpg">
@@ -42,7 +43,7 @@
     .skip-link{position:absolute;left:-9999px;top:0;z-index:1000;padding:12px 20px;background:#fff;color:#000;font-size:14px;text-decoration:none}
     .skip-link:focus{left:8px;top:8px}
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-    :root{--olive:#4c5223;--olive-light:#6b7332;--black:#000;--dark:#0a0a0a;--white:#fff;--off-white:#f5f5f5;--light-gray:#d9d9d9;--body-font:Arial, sans-serif;--heading-font:'freight-big-pro','Freight Fallback',Georgia,serif}
+    :root{--olive:#4c5223;--olive-light:#6b7332;--olive-text:#80893d;--black:#000;--dark:#0a0a0a;--white:#fff;--off-white:#f5f5f5;--light-gray:#d9d9d9;--body-font:Arial, sans-serif;--heading-font:'freight-big-pro','Freight Fallback',Georgia,serif}
     html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
     body{font-family:var(--body-font);background:var(--black);color:var(--light-gray);font-size:16px;line-height:1.6;overflow-x:hidden}
     img{max-width:100%;height:auto;display:block}
@@ -67,7 +68,7 @@
     .olive-button{display:inline-block;padding:16px 32px;background:var(--olive);color:var(--white);font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;transition:background .3s;border:none;cursor:pointer}
     .olive-button:hover{background:var(--olive-light)}
     .olive-button:disabled{opacity:.5;cursor:not-allowed}
-    .eyebrow{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--olive-light);margin-bottom:16px}
+    .eyebrow{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--olive-text);margin-bottom:16px}
     @media (max-width:768px){.header{padding:16px 20px}}
   </style>
   <link rel="stylesheet" href="/styles.css" media="print" onload="this.media='all'">
@@ -89,7 +90,7 @@
 .cart-item-img{background:rgba(255,255,255,.04);border-radius:4px;padding:8px;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
 .cart-item-img img{max-width:100%;max-height:100%;object-fit:contain}.cart-item-info h3, .cart-item-info h2{font-size:15px;color:var(--white);margin-bottom:4px;font-weight:500}
 .cart-item-info .variant{font-size:12px;color:var(--light-gray);font-weight:300}
-.cart-item-info .brand{font-size:10px;letter-spacing:2px;color:var(--olive-light);text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.cart-item-info .brand{font-size:10px;letter-spacing:2px;color:var(--olive-text);text-transform:uppercase;font-weight:600;margin-bottom:4px}
 .cart-qty{display:flex;align-items:center}
 .cart-qty button{width:28px;height:28px;background:rgba(255,255,255,.05);color:var(--white);border:1px solid rgba(255,255,255,.1);font-size:14px}
 .cart-qty input{width:40px;height:28px;text-align:center;background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.1);border-left:none;border-right:none;font-family:inherit}
@@ -116,7 +117,7 @@
 .paypal-secure-note{font-size:12px;color:var(--light-gray);text-align:center;margin-top:14px;font-weight:300}
 .paypal-error{padding:14px 18px;margin-bottom:14px;background:rgba(220,60,60,.15);border:1px solid rgba(220,60,60,.4);border-radius:4px;color:#ffb0b0;font-size:14px}
 .wholesale-cta-note{font-size:13px;color:var(--light-gray);font-weight:300;margin-top:24px;text-align:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.06)}
-.wholesale-cta-note a{color:var(--olive-light);border-bottom:1px solid var(--olive);padding-bottom:1px}
+.wholesale-cta-note a{color:var(--olive-text);border-bottom:1px solid var(--olive);padding-bottom:1px}
 .wholesale-cta-note a:hover{color:var(--white)}
 .paypal-placeholder{margin-top:24px;padding:24px;background:rgba(76,82,35,.1);border:1px dashed rgba(76,82,35,.4);border-radius:4px;text-align:center}.paypal-placeholder h3, .paypal-placeholder h2{font-size:14px;color:var(--off-white);letter-spacing:1px;margin-bottom:8px;font-weight:600}
 .paypal-placeholder p{font-size:13px;color:var(--light-gray);font-weight:300;line-height:1.7;margin-bottom:16px}
@@ -135,7 +136,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WQGCMZ9Q" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-WQGCMZ9Q" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="floating-phone-widget" id="phoneWidget">
     <div class="phone-actions" id="phoneActions">
@@ -313,7 +314,7 @@
         <div class="footer-social">
           <a href="https://www.instagram.com/studioonefresno/" target="_blank" rel="noopener">@STUDIOONEFRESNO</a>
           <a href="https://www.facebook.com/studio.one.fresno" target="_blank" rel="noopener" class="fb-icon" aria-label="Facebook">
-            <svg width="10" height="20" viewBox="0 0 10 20" fill="none"><path d="M6.5 7H9.5L8.5 11H6.5V20H3V11H0V7H3V5.128C3 3.345 3.186 2.698 3.534 2.046C3.875 1.407 4.407 0.875 5.046 0.534C5.698 0.186 6.345 0 8.128 0C8.65 0 9.108 0.05 9.5 0.15V3.5H8.128C7.159 3.5 6.862 3.537 6.556 3.694C6.329 3.812 6.162 3.979 6.044 4.206C5.887 4.512 5.85 4.809 5.85 5.778V7H6.5Z" fill="#f5f5f5"/></svg>
+            <svg aria-hidden="true" focusable="false" width="10" height="20" viewBox="0 0 10 20" fill="none"><path d="M6.5 7H9.5L8.5 11H6.5V20H3V11H0V7H3V5.128C3 3.345 3.186 2.698 3.534 2.046C3.875 1.407 4.407 0.875 5.046 0.534C5.698 0.186 6.345 0 8.128 0C8.65 0 9.108 0.05 9.5 0.15V3.5H8.128C7.159 3.5 6.862 3.537 6.556 3.694C6.329 3.812 6.162 3.979 6.044 4.206C5.887 4.512 5.85 4.809 5.85 5.778V7H6.5Z" fill="#f5f5f5"/></svg>
           </a>
         </div>
       </div>
@@ -337,7 +338,7 @@
           <a href="/wholesale-login">SHOP NICALLY HAIR</a>
         </nav>
         <div class="footer-map">
-          <button type="button" class="map-facade" onclick="var d=this.parentNode,f=document.createElement('iframe');f.src=this.getAttribute('data-src');f.width='100%';f.height='350';f.loading='lazy';f.title='Studio One Location Map';f.setAttribute('style','border:0');f.setAttribute('allowfullscreen','');d.replaceChildren(f);" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3193.8!2d-119.74!3d36.85!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDUxJzAwLjAiTiAxMTnCsDQ0JzI0LjAiVw!5e0!3m2!1sen!2sus!4v1" aria-label="Load the interactive Google map for Studio One Hair Design" style="width:100%;height:350px;border:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer;background:#101208;color:#f5f5f5;font-family:Arial,sans-serif;text-align:center;padding:20px"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#6b7332" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="#6b7332" stroke-width="2"/></svg><span style="font-size:14px;letter-spacing:.5px;color:#d9d9d9">2950 E Nees Ave., #103 &middot; Fresno, CA</span><span style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6b7332;border-bottom:1px solid #4c5223;padding-bottom:3px">View Interactive Map</span></button>
+          <button type="button" class="map-facade" onclick="var d=this.parentNode,f=document.createElement('iframe');f.src=this.getAttribute('data-src');f.width='100%';f.height='350';f.loading='lazy';f.title='Studio One Location Map';f.setAttribute('style','border:0');f.setAttribute('allowfullscreen','');d.replaceChildren(f);" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3193.8!2d-119.74!3d36.85!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDUxJzAwLjAiTiAxMTnCsDQ0JzI0LjAiVw!5e0!3m2!1sen!2sus!4v1" style="width:100%;height:350px;border:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer;background:#101208;color:#f5f5f5;font-family:Arial,sans-serif;text-align:center;padding:20px"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#6b7332" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="#6b7332" stroke-width="2"/></svg><span style="font-size:14px;letter-spacing:.5px;color:#d9d9d9">2950 E Nees Ave., #103 &middot; Fresno, CA</span><span style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#9aa257;border-bottom:1px solid #6b7332;padding-bottom:3px">View Interactive Map</span></button>
         </div>
       </div>
     </div>
