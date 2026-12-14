@@ -63,6 +63,11 @@
       "source": "/team-members/maegan-stemwedel",
       "destination": "/meet-the-team",
       "permanent": true
+    },
+    {
+      "source": "/success-stories",
+      "destination": "/testimonials",
+      "permanent": true
     }
   ],
   "headers": [

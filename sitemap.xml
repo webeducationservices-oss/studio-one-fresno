@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.studioonefresno.com/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://www.studioonefresno.com/nbr-extensions</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://www.studioonefresno.com/nically-hair</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://www.studioonefresno.com/wigs</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://www.studioonefresno.com/hair-extension-methods-fresno</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1111,12 +1111,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.studioonefresno.com/cart</loc>
-    <lastmod>2026-08-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.studioonefresno.com/blog/demystifying-hand-tied-extensions-what-to-expect-during-your-first-install</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -1189,12 +1183,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.studioonefresno.com/team-members/shelby</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.studioonefresno.com/blog/why-your-hairstyle-wont-hold-and-the-base-product-that-makes-the-difference</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -1206,4 +1194,5 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://www.studioonefresno.com/blog/menopause-changed-my-hair-texture-real-options-for-fine-frizzy-hair-in-fresno</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
