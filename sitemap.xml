@@ -116,7 +116,13 @@
   </url>
   <url>
     <loc>https://www.studioonefresno.com/wigs</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.studioonefresno.com/wig-insurance</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
