@@ -24,7 +24,8 @@
 .qb-card.is-on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .qb :is(button,a,input,textarea):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .qb-pic{display:block;aspect-ratio:3/4;background:#c9b9a4;overflow:hidden}
-.qb-shades .qb-pic{aspect-ratio:1;background:#efedea}
+.qb-shades .qb-pic,.qb-square .qb-pic{aspect-ratio:1;background:#fff}
+.qb-shades .qb-pic img,.qb-square .qb-pic img{object-fit:contain;object-position:50% 50%}
 .qb-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .qb-cap{display:flex;flex-direction:column;gap:3px;padding:12px 14px 14px;flex:1}
 .is-on>.qb-cap{background:var(--tint)}

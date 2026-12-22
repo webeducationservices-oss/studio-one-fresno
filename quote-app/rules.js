@@ -25,8 +25,8 @@ export const LACE_LENGTHS = [13, 15, 17, 19, 21, 23, 25]
 export const MONO_LENGTHS = [7, 9, 11, 13, 15, 17, 19, 21]
 
 export const COLLECTIONS = {
-  dyed: { label: 'Finished shade', image: 'shade-dre', text: 'Arrives in the finished color you pick, from solid shades to dimensional blends. This hair cannot be lightened later.' },
-  reserve: { label: 'Colored by Cat', image: 'shade-r08', text: 'Maven Reserve hair that Cat colors here in the salon, for an exact tone or highlights made just for you. Salon color is added to your quote.' },
+  dyed: { label: 'Finished shade', image: 'collection-dyed', text: 'Arrives in the finished color you pick, from solid shades to dimensional blends. This hair cannot be lightened later.' },
+  reserve: { label: 'Colored by Cat', image: 'collection-reserve', text: 'Maven Reserve hair that Cat colors here in the salon, for an exact tone or highlights made just for you. Salon color is added to your quote.' },
 }
 
 // Maven Mane's own shade names. `plan` marks a Signature Color: the highlight

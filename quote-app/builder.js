@@ -109,7 +109,7 @@ export function mountQuoteBuilder(root, opts) {
     collection: () => grid('collection', R.COLLECTIONS, (id) => {
       const s = clean(), a = R.basePrice({ ...s, collection: id }, book)
       return a == null ? '' : R.money(a) + (id === 'reserve' ? ' plus salon color' : '')
-    }, 'qb-2'),
+    }, 'qb-2 qb-square'),
     shade: () => {
       const all = R.SHADES[st.sel.collection] || [], fams = [...new Set(all.map((s) => s.family))]
       return `<div class="qb-chips"><button type="button" data-fam="" class="${st.family ? '' : 'is-on'}">All</button>${fams.map((f) => `<button type="button" data-fam="${f}" class="${st.family === f ? 'is-on' : ''}">${f}</button>`).join('')}</div>
